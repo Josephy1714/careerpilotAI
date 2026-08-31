@@ -1,7 +1,7 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { startTransition, useEffect, useState } from "react";
+import { startTransition, Suspense, useEffect, useState } from "react";
 
 type CareerDocument = {
   title?: string;
@@ -137,7 +137,7 @@ function buildCreateCvContextMessage(): { message: string; metadata: Record<stri
   }
 }
 
-export default function WorkspacePage() {
+function WorkspacePageContent() {
   const searchParams = useSearchParams();
   const [input, setInput] = useState("");
   const [messages, setMessages] = useState<ChatMessage[]>([]);
@@ -658,5 +658,13 @@ Important:
         </div>
       </div>
     </main>
+  );
+}
+
+export default function WorkspacePage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-slate-950" />}>
+      <WorkspacePageContent />
+    </Suspense>
   );
 }
