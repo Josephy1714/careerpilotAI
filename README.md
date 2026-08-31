@@ -16,6 +16,14 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+Before starting the app, create `.env.local` and add an OpenRouter server key:
+
+```env
+OPENROUTER_API_KEY=your_openrouter_api_key
+```
+
+Keep this key server-side and do not prefix it with `NEXT_PUBLIC_`. The create-CV and upload analysis routes use it to generate structured document content.
+
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
