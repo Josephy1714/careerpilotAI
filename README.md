@@ -1,44 +1,120 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CareerPilotAI 🚀
 
-## Getting Started
+> Your AI-powered career companion for smarter job applications.
 
-First, run the development server:
+CareerPilotAI is an AI-powered career platform designed to help job seekers create, improve, and tailor their professional documents while making the job application process easier and more effective.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Instead of using separate tools for resumes, CVs, cover letters, job matching, and career preparation, CareerPilotAI brings these workflows together in one intelligent workspace.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-Before starting the app, create `.env.local` and add an OpenRouter server key:
+## ✨ What CareerPilotAI Does
 
-```env
-OPENROUTER_API_KEY=your_openrouter_api_key
-```
+CareerPilotAI is being built to help users throughout the entire job application journey.
 
-Keep this key server-side and do not prefix it with `NEXT_PUBLIC_`. The create-CV and upload analysis routes use it to generate structured document content.
+### 📄 Resume & CV Creation
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Create professional, ATS-friendly resumes and CVs using an AI-guided workflow.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The AI learns about the user's:
 
-## Learn More
+- Education
+- Work experience
+- Skills
+- Projects
+- Achievements
+- Certifications
+- Career goals
 
-To learn more about Next.js, take a look at the following resources:
+It can identify missing information and ask relevant questions before generating the final document.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### ✍️ Resume & CV Improvement
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Upload an existing resume or CV and receive AI-powered suggestions to improve:
 
-## Deploy on Vercel
+- Content
+- Structure
+- Clarity
+- Professional wording
+- ATS compatibility
+- Skills presentation
+- Achievement descriptions
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 💌 Cover Letters
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Generate tailored cover letters based on:
+
+- The user's professional profile
+- Their resume/CV
+- The target position
+- Job requirements
+
+### 🎯 Job Matching
+
+Analyze a user's profile or resume against a job description and identify:
+
+- Skill matches
+- Missing skills
+- Strengths
+- Potential weaknesses
+- Overall suitability
+- Areas to improve
+
+### 🎤 Interview Preparation
+
+Prepare for interviews with AI-generated questions, suggested answers, follow-up questions, and role-specific preparation.
+
+### 📊 Application Tracker
+
+Keep track of job applications, including:
+
+- Company
+- Position
+- Application date
+- Application status
+- Interview stages
+- Notes
+- Follow-ups
+
+---
+
+## 🧠 AI-Powered Career Workspace
+
+CareerPilotAI uses an interactive workspace where users can communicate with an AI career assistant.
+
+The goal is not simply to generate documents from a form.
+
+Instead, the AI can:
+
+1. Understand the user's background
+2. Identify missing information
+3. Ask relevant questions
+4. Remember the conversation context
+5. Build a structured professional profile
+6. Generate tailored career documents
+7. Help the user improve their applications
+
+---
+
+## 🏗️ Core Workflow
+
+```text
+User
+  ↓
+CareerPilotAI
+  ↓
+Professional Profile
+  ↓
+AI Career Assistant
+  ↓
+Resume / CV
+  ↓
+Cover Letter
+  ↓
+Job Matching
+  ↓
+Application
+  ↓
+Interview Preparation
+  ↓
+Application Tracking
